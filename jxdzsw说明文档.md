@@ -6,6 +6,7 @@
 ## 后台部署说明
 * 使用https协议，请先生成ssl证书
 * 后端框架为Thinkphp，请参考网上资料进行部署
+* 管理员后台https://jxdzsw.tikyy.com/admin，初始账号：111111，初始密码：111111
 
 ## 前端发布说明
 * app.js 存在全局变量 website，如使用其他域名，请修改该变量
